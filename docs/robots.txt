@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soloveyska1.github.io/gost-7-32-word-templates-2027/sitemap.xml
