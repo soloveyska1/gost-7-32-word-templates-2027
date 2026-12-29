@@ -3,6 +3,7 @@
 Открытый набор из **8 готовых эталонных файлов `.docx`** для Microsoft Word, LibreOffice и Яндекс Документов с настроенной геометрией страницы, стилями автооглавления, нумерацией без титульного листа, образцами таблиц и библиографии, а также автономный Python-скрипт `gost_docx_linter.py` для быстрой самопроверки документа перед нормоконтролем.
 
 - **Веб-каталог и онлайн-инструменты:** [akademsalon.ru/templates/](https://akademsalon.ru/templates/)
+- **Скачать все 8 шаблонов одним архивом (`.zip`):** [GitHub Release v2027.1.0](https://github.com/soloveyska1/gost-7-32-word-templates-2027/releases/download/v2027.1.0/vse-shablony-gost-7-32-2017-2027.zip)
 - **Онлайн-проверка `.docx` в браузере (без загрузки файла на сервер):** [akademsalon.ru/proverka-oformleniya-po-gostu.html](https://akademsalon.ru/proverka-oformleniya-po-gostu.html)
 - **Мгновенный ГОСТ-инспектор `.docx` в Telegram за 5 секунд (`/gost`):** [t.me/academic_saloon_bot?start=gost_check](https://t.me/academic_saloon_bot?start=gost_check)
 - **Пошаговая инструкция настройки Word за 3 минуты:** [akademsalon.ru/shablony-po-gostu-word.html](https://akademsalon.ru/shablony-po-gostu-word.html)
@@ -48,8 +49,12 @@
 7. **Конструктор введения курсовой и ВКР (объект, предмет, цель, задачи):** <https://akademsalon.ru/konstruktor-vvedeniya-vkr.html>
 8. **Калькулятор тайминга защитной речи (5–7 минут):** <https://akademsalon.ru/kalkulyator-rechi-zashchity-vkr.html>
 9. **Конструктор IMRAD-структуры научной статьи РИНЦ:** <https://akademsalon.ru/generator-stati-rinc.html>
-10. **7 бесплатных PDF-шпаргалок (чек-лист 30 пунктов перед сдачей, матрица введения, защита):** <https://akademsalon.ru/guides/>
-11. **Для студентов СПбГИПСР — проверка по кафедральному стандарту института:** <https://studkladovaya.ru/tools/gost>
+10. **Генератор отзыва научного руководителя и рецензии на ВКР / магистерскую:** <https://akademsalon.ru/generator-otzyva-i-recenzii-vkr.html>
+11. **Калькулятор объёма страниц Word по ГОСТ и авторских листов ВАК/РИНЦ:** <https://akademsalon.ru/kalkulyator-obema-stranic-gost.html>
+12. **Тренажёр вопросов комиссии ГЭК на защите с готовыми каркасами ответов:** <https://akademsalon.ru/trenazher-voprosov-komissii-vkr.html>
+13. **Онлайн-подбор индекса УДК и шифра специальности ВАК (2027):** <https://akademsalon.ru/podbor-udk-dlya-stati-onlayn.html>
+14. **7 бесплатных PDF-шпаргалок (чек-лист 30 пунктов перед сдачей, матрица введения, защита):** <https://akademsalon.ru/guides/>
+15. **Для студентов СПбГИПСР — проверка по кафедральному стандарту института:** <https://studkladovaya.ru/tools/gost>
 
 ---
 
